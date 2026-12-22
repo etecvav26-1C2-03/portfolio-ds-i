@@ -1,8 +1,8 @@
-# {{SUBJECT_PT}} ({{SUBJECT_EN}})
+# Desenvolvimento de Sistemas I (Systems Development I)
 
 [English](README.md)
 
-Portfólio de estudo de {{SUBJECT_PT}}, {{YEAR_PT}}. Turma 1C2 do técnico em Desenvolvimento de Sistemas da ETEC Vasco Antonio Venchiarutti, em Jundiaí. Feito pelo Anseris Den.
+Portfólio de estudo de Desenvolvimento de Sistemas I, 2º ano (2027). Turma 1C2 do técnico em Desenvolvimento de Sistemas da ETEC Vasco Antonio Venchiarutti, em Jundiaí. Feito pelo Anseris Den.
 
 ## Como navegar
 

@@ -1,8 +1,8 @@
-# {{SUBJECT_EN}} ({{SUBJECT_PT}})
+# Systems Development I (Desenvolvimento de Sistemas I)
 
 [Português](README.pt-BR.md)
 
-Study portfolio for {{SUBJECT_EN}}, {{YEAR_EN}}. Class 1C2 of the Systems Development technical course at ETEC Vasco Antonio Venchiarutti, Jundiaí. By Anseris Den.
+Study portfolio for Systems Development I, 2nd year (2027). Class 1C2 of the Systems Development technical course at ETEC Vasco Antonio Venchiarutti, Jundiaí. By Anseris Den.
 
 ## How to navigate
 
